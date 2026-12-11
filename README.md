@@ -1,6 +1,3 @@
-# Software-Engineering---PakMedRecord
-This repo is made for our 6th semester SE project
-
 **Live demo: https://pakmedrecord.vercel.app**
 
 Start from the landing page: **Get started** creates a patient, doctor or hospital account, and **Sign in** covers every role (patient, doctor, hospital/clinic staff, PakMedRecord team). Hospitals and doctors appear to patients once a PakMedRecord admin verifies them.
